@@ -27,3 +27,6 @@ git branch -a
 
 ### ブランチをリモートに登録
 git push -u origin 作成したブランチ名
+
+### 作業中ブランチへ master を取り込む(--no-ff有無については運用ルール等によります。)
+git merge --no-ff origin/master
